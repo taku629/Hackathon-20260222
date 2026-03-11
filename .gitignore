@@ -1,14 +1,17 @@
 # .gitignore
+
 # Frontend
-frontend/node_modules/
-frontend/dist/
-frontend/.env
+progress-ai/frontend/node_modules/
+progress-ai/frontend/dist/
+progress-ai/frontend/.env
 
 # Backend
-backend/venv/
-backend/__pycache__/
-backend/*.pyc
-backend/.env
+progress-ai/backend/venv/
+progress-ai/backend/__pycache__/
+progress-ai/backend/*.pyc
+progress-ai/backend/.env
+progress-ai/backend/progress_ai.db
 
 # OS
 .DS_Store
+Thumbs.db
